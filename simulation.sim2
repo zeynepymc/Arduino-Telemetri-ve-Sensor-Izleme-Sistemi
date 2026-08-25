@@ -1,0 +1,63 @@
+<circuit version="2.0.0-" rev="260501" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" anicurr="0" ansi="0" width="3200" height="2400" >
+
+<item itemtype="Subcircuit" CircId="Uno-1" mainComp="false" Show_id="true" Show_Val="false" Pos="-336,-208" rotation="0" hflip="1" vflip="1" label="Uno-1" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Package="1- Board">
+<mainCompProps MainCompId="mega328-109" Package="1- mega328_DIP" Frequency="16 MHz" ForceFreq="true" savePGM="false" Program="build/arduino.avr.uno/24agus_telemetriProje.ino.hex" Auto_Load="false" saveEepr="true" MainMcu="true" SerialMon="-1" />
+</item>
+
+<item itemtype="Led" CircId="Led-4" mainComp="false" Show_id="false" Show_Val="false" Pos="-432,-148" rotation="0" hflip="1" vflip="1" label="Led-4" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Red" Grounded="false" Threshold="1.8 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Led" CircId="Led-5" mainComp="false" Show_id="false" Show_Val="false" Pos="-432,-100" rotation="0" hflip="1" vflip="1" label="Led-5" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Green" Grounded="false" Threshold="3.5 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Led" CircId="Led-6" mainComp="false" Show_id="false" Show_Val="false" Pos="-432,-56" rotation="0" hflip="1" vflip="1" label="Led-6" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Blue" Grounded="false" Threshold="3.6 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Potentiometer" CircId="Potentiometer-10" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-104,-140" rotation="0" hflip="1" vflip="1" label="Potentiometer-10" idLabPos="-16,-40" labelrot="0" valLabPos="15,-20" valLabRot="0" Resistance="1 kΩ" Value_Ohm="977 Ω" Slider="false" Scale="1" />
+
+<item itemtype="Potentiometer" CircId="Potentiometer-11" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-100,-56" rotation="0" hflip="1" vflip="1" label="Potentiometer-11" idLabPos="-16,-40" labelrot="0" valLabPos="15,-20" valLabRot="0" Resistance="1 kΩ" Value_Ohm="626 Ω" Slider="false" Scale="1" />
+
+<item itemtype="SerialPort" CircId="SerialPort-14" mainComp="false" Show_id="false" Show_Val="false" Pos="-304,-240" rotation="0" hflip="1" vflip="1" label="SerialPort-20" idLabPos="-20,-32" labelrot="0" valLabPos="-16,20" valLabRot="0" Auto="false" Port="COM20" Baudrate="9600 _Bd" DataBits="8 _bits" StopBits="1 _bits" SerialMon="false" />
+
+<item itemtype="Node" CircId="Node-7" mainComp="false" Pos="-340,-72" />
+
+<item itemtype="Node" CircId="Node-9" mainComp="false" Pos="-352,-72" />
+
+<item itemtype="Node" CircId="Node-12" mainComp="false" Pos="-168,-112" />
+
+<item itemtype="Node" CircId="Node-13" mainComp="false" Pos="-84,-108" />
+
+<item itemtype="Connector" uid="Connector-3" startpinid="Led-4-lPin" endpinid="Uno-1-3" pointList="-448,-148,-448,-168,-328,-168" />
+
+<item itemtype="Connector" uid="Connector-4" startpinid="Led-5-lPin" endpinid="Uno-1-5" pointList="-448,-100,-448,-124,-372,-124,-372,-152,-328,-152" />
+
+<item itemtype="Connector" uid="Connector-6" startpinid="Led-6-lPin" endpinid="Uno-1-6" pointList="-448,-56,-448,-80,-360,-80,-360,-144,-328,-144" />
+
+<item itemtype="Connector" uid="Connector-8" startpinid="Led-5-rPin" endpinid="Node-7-1" pointList="-416,-100,-340,-100,-340,-72" />
+
+<item itemtype="Connector" uid="Connector-10" startpinid="Node-7-2" endpinid="Uno-1-GND2" pointList="-340,-72,-328,-72" />
+
+<item itemtype="Connector" uid="Connector-14" startpinid="Led-4-rPin" endpinid="Node-9-1" pointList="-416,-148,-380,-148,-380,-72,-352,-72" />
+
+<item itemtype="Connector" uid="Connector-15" startpinid="Led-6-rPin" endpinid="Node-9-0" pointList="-416,-56,-416,-52,-360,-52,-360,-72,-352,-72" />
+
+<item itemtype="Connector" uid="Connector-16" startpinid="Node-9-2" endpinid="Node-7-0" pointList="-352,-72,-340,-72" />
+
+<item itemtype="Connector" uid="Connector-17" startpinid="Potentiometer-10-PinM" endpinid="Uno-1-A0" pointList="-104,-124,-140,-124,-140,-152,-184,-152" />
+
+<item itemtype="Connector" uid="Connector-18" startpinid="Potentiometer-11-PinM" endpinid="Uno-1-A1" pointList="-100,-40,-100,-32,-156,-32,-156,-160,-184,-160" />
+
+<item itemtype="Connector" uid="Connector-20" startpinid="Potentiometer-11-PinA" endpinid="Node-12-1" pointList="-116,-56,-152,-56,-152,-112,-168,-112" />
+
+<item itemtype="Connector" uid="Connector-21" startpinid="Potentiometer-10-PinA" endpinid="Node-12-0" pointList="-120,-140,-168,-140,-168,-112" />
+
+<item itemtype="Connector" uid="Connector-22" startpinid="Node-12-2" endpinid="Uno-1-5V0" pointList="-168,-112,-184,-112" />
+
+<item itemtype="Connector" uid="Connector-24" startpinid="Potentiometer-10-PinB" endpinid="Node-13-1" pointList="-88,-140,-88,-108,-84,-108" />
+
+<item itemtype="Connector" uid="Connector-25" startpinid="Potentiometer-11-PinB" endpinid="Node-13-0" pointList="-84,-56,-84,-108" />
+
+<item itemtype="Connector" uid="Connector-26" startpinid="Node-13-2" endpinid="Uno-1-GND0" pointList="-84,-108,-84,-128,-184,-128" />
+
+<item itemtype="Connector" uid="Connector-27" startpinid="SerialPort-14-pin1" endpinid="Uno-1-1" pointList="-344,-232,-352,-232,-352,-184,-328,-184" />
+
+<item itemtype="Connector" uid="Connector-33" startpinid="SerialPort-14-pin0" endpinid="Uno-1-0" pointList="-344,-248,-364,-248,-364,-192,-328,-192" />
+
+</circuit>
